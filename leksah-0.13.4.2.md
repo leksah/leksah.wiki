@@ -1,3 +1,5 @@
+Release Date: May 21, 2014
+
 ### Notes
 This should fix the lockup issue on first start.  It also adds a HLint replacement feature. 
 
