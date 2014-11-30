@@ -1,9 +1,11 @@
 [Browse Available Downloads](http://www.leksah.org/packages/)
 
 ### Newest Release
-[[Leksah-0.14.1]] - 2014-09-22
+[[Leksah-0.14.2]] - 2014-12-01
 
 ### Previous Releases
+[[Leksah-0.14.1]] - 2014-09-22
+
 [[Leksah-0.14.0]] - 2014-08-31
 
 [[leksah-0.13.4.2]] - 2014-05-21
