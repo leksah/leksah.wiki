@@ -12,7 +12,7 @@ Uses HTTP package for downloading metadata (instead of curl or wget).
 #### OS X (64 bit)
  * [leksah-0.14.3.0-ghc-7.8.3.dmg](http://www.leksah.org/packages/leksah-0.14.3.0-ghc-7.8.3.dmg)
 
-#### Windows (64 bit) (Not Updated)
+#### Windows (64 bit)
  * [leksah-0.14.3.0-ghc-7.8.3.msi](http://www.leksah.org/packages/leksah-0.14.3.0-ghc-7.8.3.msi)
 
 #### Linux
