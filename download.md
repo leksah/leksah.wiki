@@ -24,11 +24,11 @@ For detailed installation instructions consult the User Manual and the (currentl
 
 When you first run Leksah it will take some minutes or so to index the Haskell metadata and may give no feedback.
 
-Leksah don't run with ghc-6.12.2 because of this bug: http://hackage.haskell.org/trac/ghc/ticket/4038
+Leksah doesn't run with ghc-6.12.2 because of this bug: http://hackage.haskell.org/trac/ghc/ticket/4038
 
 ## Hackage
 
-Install from Hackage if their is no specific installer/package available for your OS, or if you are an experienced (Haskell) developer and know what you do. Latest published version is here. You need to have gtk2hs installed, which is now available on Hackage. Leksah needs as well the gtksourceview2 part of gtk2hs. On Windows and Mac it is more complicated, so that we suggest you use the installers. Here you find more info about installing gtk2hs.
+Install from Hackage if there is no specific installer/package available for your OS, or if you are an experienced (Haskell) developer and know what you do. Latest published version is here. You need to have gtk2hs installed, which is now available on Hackage. Leksah needs as well the gtksourceview2 part of gtk2hs. On Windows and Mac it is more complicated, so that we suggest you use the installers. Here you find more info about installing gtk2hs.
 
     
 cabal install gtk2hs-buildtools
