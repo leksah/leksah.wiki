@@ -26,5 +26,7 @@ Release Date: 2015-05-25
  * [leksah-0.15.0.1-ghc-7.8.4.msi](http://www.leksah.org/packages/leksah-0.15.0.1-ghc-7.8.4.msi) for use with ghc 7.8.4
  * [leksah-0.15.0.1-ghc-7.8.3.msi](http://www.leksah.org/packages/leksah-0.15.0.1-ghc-7.8.3.msi) for use with ghc 7.8.3
 
+There is a bug that causes Leksah to crash when evaluating expressions using GHCi.  The issue and a work around can be found [here](https://github.com/leksah/leksah/issues/72).
+
 #### Linux
  * [Hackage, leksah-0.15.0.1](https://hackage.haskell.org/package/leksah-0.15.0.1)
