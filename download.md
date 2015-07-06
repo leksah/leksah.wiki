@@ -2,9 +2,11 @@
 
 ### Newest Release
 
-[[Leksah-0.15.0.5]] - 2015-06-21
+[[Leksah-0.15.0.6]] - 2015-07-06
 
 ### Previous Releases
+
+[[Leksah-0.15.0.5]] - 2015-06-21
 
 [[Leksah-0.15.0.3]] - 2015-06-15
 
