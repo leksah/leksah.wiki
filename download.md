@@ -80,7 +80,7 @@ When you first run Leksah it will take some minutes or so to index the Haskell m
 
 **archlinux**
 
-archlinux provides packages for leksah.
+~~archlinux provides packages for leksah.~~ [Doesn't work anymore](https://aur.archlinux.org/packages/leksah/), downloading from Cabal works fine
 
 **Fedora**
 
