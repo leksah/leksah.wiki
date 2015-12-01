@@ -65,7 +65,7 @@ This will be the *workspace* for your project.
      The Create New Package dialog appears
   1. Choose a name, like `myfirst`.
   1. Leave the other fields alone,
-     but note the third field, *Existing package to copy*.
+     but check the third field, *Existing package to copy* and then select hello from the dropdown box
   1. Click create package.
 
 1. If you check the files tab in the side-bar on the right side of the editor window,
