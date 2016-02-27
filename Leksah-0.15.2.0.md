@@ -1,4 +1,4 @@
-Release Date: 2015-02-27
+Release Date: 2016-02-27
 
 #### OS X (64 bit)
  * [leksah-0.15.2.0-ghc-7.10.3.dmg](http://www.leksah.org/packages/leksah-0.15.2.0-ghc-7.10.3.dmg) for use with GHC 7.10.3
