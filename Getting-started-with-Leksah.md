@@ -26,7 +26,7 @@ Windows as of 2016-07-24
 install leksah
 3. install [LekSah 64bit](http://www.leksah.org/packages/leksah-0.15.2.0-ghc-7.10.3.msi) from [Download LekSah-0.15.2.0](https://github.com/leksah/leksah/wiki/Leksah-0.15.2.0)
 
-The LekSah installation will create a sample project called "leksah-welcome" in %userprofile%\.leksah-0.15 (at least on Windows 10 Pro)
+The LekSah installation will create a sample project called "leksah-welcome" in `%userprofile%\.leksah-0.15` (at least on Windows 10 Pro)
 
 To test the installation with the sample package you aught to copy it to a desired location, create a workspace file for it, installed it's package dependencies, and run/build it. For example:
 
