@@ -1,6 +1,8 @@
 Install
 =======
 
+Linux
+-----
 Here's a really simple, clean way to install Leksah on Linux.
 These instructions worked with GHC 7.8.3 and leksah 0.14.1.
 It should be easily adaptable to other platforms and versions, but YMMV.
@@ -16,6 +18,24 @@ $ cabal install leksah
 NB: This is not a permanent install, by any means.
 But it is enough if you just want to try out Leksah
 without dealing with too many dependency issues.
+
+Windows as of 2016-07-24
+------------------------
+1. install [CygWin64](https://cygwin.com/setup-x86_64.exe) from [CygWin Install](https://cygwin.com/install.html)
+2. install [minimal haskell platform 64bit](https://haskell.org/platform/download/8.0.1/HaskellPlatform-8.0.1-minimal-x86_64-setup-a.exe) from [Haskell Windows Platform](https://www.haskell.org/platform/windows.html)
+install leksah
+
+The installation will create a sample project called "leksah-welcome" in %userprofile%\.leksah-0.15 (at least on Windows 10 Pro)
+
+To test the installation with the sample package you aught to copy it to a desired location, create a workspace for it, installed it's dependencies, and run/build it. For example:
+1. md c:\lksh
+2. xcopy  /s  %userprofile%\.leksah-0.15\leksah-welcome\*.*   c:\lksh\leksah-welcome\
+3. launch LekSah and perform the following:
+3. a. create a new workspace file called, c:\lksh\leksah-welcome\leksah-welcome
+3. b. add the existing package, c:\lksh\leksah-welcome\leksah-welcome.cabal, to it
+3. c. install dependencies for it using LekSah's "Package -> Install Dependencies" menu option sequence
+3. d. run or build then run the package, "Package -> Run"
+3. e. observe, "Hello World", printed in the log displayed on the lower right panel.
 
 Running
 =======
