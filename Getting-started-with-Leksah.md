@@ -24,10 +24,11 @@ Windows as of 2016-07-24
 1. install [CygWin64](https://cygwin.com/setup-x86_64.exe) from [CygWin Install](https://cygwin.com/install.html)
 2. install [minimal haskell platform 64bit](https://haskell.org/platform/download/8.0.1/HaskellPlatform-8.0.1-minimal-x86_64-setup-a.exe) from [Haskell Windows Platform](https://www.haskell.org/platform/windows.html)
 install leksah
+3. install [LekSah](https://github.com/leksah/leksah/wiki/Leksah-0.15.2.0) from [Download LekSah](https://github.com/leksah/leksah/wiki/download)
 
-The installation will create a sample project called "leksah-welcome" in %userprofile%\.leksah-0.15 (at least on Windows 10 Pro)
+The LekSah installation will create a sample project called "leksah-welcome" in %userprofile%\.leksah-0.15 (at least on Windows 10 Pro)
 
-To test the installation with the sample package you aught to copy it to a desired location, create a workspace for it, installed it's dependencies, and run/build it. For example:
+To test the installation with the sample package you aught to copy it to a desired location, create a workspace file for it, installed it's package dependencies, and run/build it. For example:
 1. md c:\lksh
 2. xcopy  /s  %userprofile%\.leksah-0.15\leksah-welcome\*.*   c:\lksh\leksah-welcome\
 3. launch LekSah and perform the following:
