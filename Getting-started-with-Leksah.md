@@ -30,14 +30,15 @@ The LekSah installation will create a sample project called "leksah-welcome" in 
 
 To test the installation with the sample package you aught to copy it to a desired location, create a workspace file for it, installed it's package dependencies, and run/build it. For example:
 
-1. `md c:\lksh`
-2. `xcopy  /s  %userprofile%\.leksah-0.15\leksah-welcome\*.*   c:\lksh\leksah-welcome\`
+1. create a development container for convenience `md c:\lksh`
+2. copy the default project into a sub-container here called `leksah-welcome`: `xcopy  /s  %userprofile%\.leksah-0.15\leksah-welcome\*.*   c:\lksh\leksah-welcome\`
 
-Next, launch LekSah and perform the following:
-1. create a new workspace file called, `c:\lksh\leksah-welcome\leksah-welcome`
-2. add the existing package, `c:\lksh\leksah-welcome\leksah-welcome.cabal`, to it
-3. install dependencies for it using LekSah's "Package -> Install Dependencies" menu option sequence
-4. run or build then run the package, "Package -> Run"
+Next, launch LekSah and perform the following within it:
+
+1. create a new workspace file with the sample package folder using "File -> New -> Workspace" and setting the filename to: `c:\lksh\leksah-welcome\leksah-welcome`. This new workspace is now open in LekSah.
+2. add the copied sample package to this existing package to this newly created workspace using "Workspace -> Add Package" and finding, `c:\lksh\leksah-welcome\leksah-welcome.cabal`.
+3. install dependencies required by the package using "Package -> Install Dependencies" 
+4. compile and run the package using "Package -> Run"
 5. observe, "Hello World", printed in the log displayed on the lower right panel.
 
 Running
