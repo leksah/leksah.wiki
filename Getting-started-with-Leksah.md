@@ -31,7 +31,7 @@ The LekSah installation will create a sample project called "leksah-welcome" in 
 To test the installation with the sample package you aught to copy it to a desired location, create a workspace file for it, installed it's package dependencies, and run/build it. For example:
 
 1. create a development container for convenience `md c:\lksh`
-2. copy the default project into a sub-container here called `leksah-welcome`: `xcopy  /s  %userprofile%\.leksah-0.15\leksah-welcome\*.*   c:\lksh\leksah-welcome\`
+2. copy the default project into a sub-container here called `leksah-welcome` as follows: `xcopy  /s  %userprofile%\.leksah-0.15\leksah-welcome\*.*   c:\lksh\leksah-welcome\`
 
 Next, launch LekSah and perform the following within it:
 
