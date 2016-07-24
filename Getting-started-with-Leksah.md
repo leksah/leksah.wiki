@@ -21,6 +21,8 @@ without dealing with too many dependency issues.
 
 Windows as of 2016-07-24
 ------------------------
+ ---Note: default installation options are good.
+
 1. install [CygWin64](https://cygwin.com/setup-x86_64.exe) from [CygWin Install](https://cygwin.com/install.html)
 2. install [minimal haskell platform 64bit](https://haskell.org/platform/download/8.0.1/HaskellPlatform-8.0.1-minimal-x86_64-setup-a.exe) from [Haskell Windows Platform](https://www.haskell.org/platform/windows.html)
 install leksah
