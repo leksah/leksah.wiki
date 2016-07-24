@@ -32,13 +32,13 @@ To test the installation with the sample package you aught to copy it to a desir
 
 1. `md c:\lksh`
 2. `xcopy  /s  %userprofile%\.leksah-0.15\leksah-welcome\*.*   c:\lksh\leksah-welcome\`
-3. launch LekSah and perform the following:
 
-   a. create a new workspace file called, `c:\lksh\leksah-welcome\leksah-welcome`
-   b. add the existing package, `c:\lksh\leksah-welcome\leksah-welcome.cabal`, to it
-   c. install dependencies for it using LekSah's "Package -> Install Dependencies" menu option sequence
-   d. run or build then run the package, "Package -> Run"
-   e. observe, "Hello World", printed in the log displayed on the lower right panel.
+Next, launch LekSah and perform the following:
+1. create a new workspace file called, `c:\lksh\leksah-welcome\leksah-welcome`
+2. add the existing package, `c:\lksh\leksah-welcome\leksah-welcome.cabal`, to it
+3. install dependencies for it using LekSah's "Package -> Install Dependencies" menu option sequence
+4. run or build then run the package, "Package -> Run"
+5. observe, "Hello World", printed in the log displayed on the lower right panel.
 
 Running
 =======
