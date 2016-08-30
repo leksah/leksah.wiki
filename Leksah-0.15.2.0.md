@@ -13,7 +13,7 @@ Release Date: 2016-02-27
  * [leksah-0.15.2.0-ghc-7.8.3.msi](http://www.leksah.org/packages/leksah-0.15.2.0-ghc-7.8.3.msi) for use with GHC 7.8.3
 
 #### Linux
- * [Hackage, leksah-0.15.2.0](https://hackage.haskell.org/package/leksah-0.15.2.0) use these [instructions](https://github.com/leksah/leksah#building-on-linux) to build it.
+ * [Hackage, leksah-0.15.2.0](https://hackage.haskell.org/package/leksah-0.15.2.0) use these [instructions](https://github.com/leksah/leksah#installing-from-hackage) to build it.
 
 ### Notes
 
