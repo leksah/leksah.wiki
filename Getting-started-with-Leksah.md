@@ -1,6 +1,8 @@
 Install
 =======
 
+*This information below is outdated. Follow this resource instead:* https://github.com/leksah/leksah#building-from-source 
+
 Linux
 -----
 Here's a really simple, clean way to install Leksah on Linux.
