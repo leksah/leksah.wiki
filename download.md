@@ -1,10 +1,17 @@
 [Browse Available Downloads](http://www.leksah.org/packages/)
 
-### Newest Release
+### Getting ready for 0.16 Release - 2017-02-27
 
-[[Leksah-0.15.2.0]] - 2016-02-27
+It has been exactly a year since the last release and while 0.16 (currently under development in github) is still not as polished as we would like it is probably a better option for most users.  You can help us get ready for an official release by trying it out and reporting the issues you find (or better yet sending fixes).
+
+The latest build instructions are [here](https://github.com/leksah/leksah#building-from-source).
+
+Note: Building on Windows and OS X can be difficult.  Windows users can download a binary built from the latest github source [here](https://ci.appveyor.com/project/hamishmack/leksah/build/artifacts).  We are hoping to set up something similar for OS X soon.
+
 
 ### Previous Releases
+
+[[Leksah-0.15.2.0]] - 2016-02-27
 
 [[Leksah-0.15.1.4]] - 2015-08-24
 
