@@ -1,4 +1,4 @@
-##Outdated: [read here](https://github.com/leksah/leksah#getting-leksah)
+## Outdated: [read here](https://github.com/leksah/leksah#getting-leksah)
 
 [Browse Available Downloads](http://www.leksah.org/packages/)
 
