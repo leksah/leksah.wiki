@@ -1,3 +1,5 @@
+##Outdated: [read here](https://github.com/leksah/leksah#getting-leksah)
+
 [Browse Available Downloads](http://www.leksah.org/packages/)
 
 ### Getting ready for 0.16 Release - 2017-02-27
